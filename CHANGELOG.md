@@ -2,6 +2,21 @@
 
 新しい回を上に足す。
 
+## 2026-12-15 定期収集（重点: 指標と計量書誌学（引用・価値評価・技術の新しさ））
+
+- 新規: science-linkage（サイエンス・リンケージ（特許から論文への引用による科学への近さ））
+- 新規: science-driven-novelty（科学に根ざした新規性（科学の辞書で測る特許の科学への近さ））
+- 新規: reliance-on-science（Reliance on Science（特許から論文への引用の公開データ））
+- 新規: breakthrough-quality-value-divergence（ブレイクスルーの発明では技術の質と経済価値がずれる（Marchesini・Valentini 2026））
+- 新規: patents-innovation-information-loss（特許はイノベーションの情報をどれだけ捉えるか（Taalbi 2025、情報理論による測定））
+- 更新: forward-citations（被引用の上位では技術の質と経済価値の相関が消えるという 2026 年の所見を注意点に足し、根拠の文献に breakthrough-quality-value-divergence を加えた）
+- 確かめ直し: 該当なし（前回までの記録では next_review は全件 2027-02-28 以降。今回は kb/ の全文検索を使えず、記録からの判断）
+- 調べ方: 今回はウェブページの取得の道具を使えず、論文の要旨と書誌は OpenAlex で確かめた。要旨に無い計算の細部は「（未検証）」とした
+- 見送った主な候補と理由
+  - 欧州の高等教育機関の特許のデータセット（KC-HEI、Journal of Informetrics 2026）: データの公開の条件と入手先を確かめられなかったため
+  - 特許の技術革新の度合いを教師なし学習で測る枠組み（Scientometrics 2025）: 要旨を取得できず中身を確かめられなかったため
+  - OECD の特許の質の指標の 2026 年の更新: 新しい版の公開を確かめられなかったため（既存の oecd-patent-quality-indicators はそのまま）
+
 ## 2026-12-12 MCP サーバー
 
 - Claude Code・Claude Desktop から使える MCP サーバー（`scripts/mcp_server.py`）を足した。道具は 7 つ（全体・探す・1 件の全文・関係を両方向で・分析ワークフローの手順・手法の早見表・失敗事例）で、どれも読むだけ。項目のファイルが変わると、次の呼び出しで読み直す

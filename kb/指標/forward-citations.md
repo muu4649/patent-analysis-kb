@@ -8,7 +8,7 @@ purpose: [経営戦略, 投資・提携, 知財実務]
 level: 実務
 tags: [引用, 価値評価, 統計]
 origin: 'Trajtenberg（1990）らの研究で広まる'
-related: [backward-citations, citation-analysis, count-is-not-value, hall-jaffe-trajtenberg-2001, family-size, trajtenberg-1990, harhoff-1999, oecd-patent-quality-indicators]
+related: [backward-citations, citation-analysis, count-is-not-value, hall-jaffe-trajtenberg-2001, family-size, trajtenberg-1990, harhoff-1999, oecd-patent-quality-indicators, breakthrough-quality-value-divergence]
 sources:
   - title: 'NBER Working Paper 8498 "The NBER Patent Citations Data File: Lessons, Insights and Methodological Tools"'
     url: https://www.nber.org/papers/w8498
@@ -16,14 +16,17 @@ sources:
   - title: 'NBER Working Paper 5741 "How to Count Patents and Value Intellectual Property"'
     url: https://nber.org/papers/w5741
     accessed: 2026-11-29
+  - title: 'Marchesini, Valentini, When creation and capture diverge - Why breakthrough inventions do not break through alike, Strategic Management Journal（2026）'
+    url: https://doi.org/10.1002/smj.70086
+    accessed: 2026-12-15
 verification: 一部未検証
 status: 現行
 next_review: 2027-02-28
-updated: 2026-11-29
+updated: 2026-12-15
 relations:
   complements: [family-size]
   limited_by: [count-is-not-value]
-  validated_by: [hall-jaffe-trajtenberg-2001, trajtenberg-1990, harhoff-1999, oecd-patent-quality-indicators]
+  validated_by: [hall-jaffe-trajtenberg-2001, trajtenberg-1990, harhoff-1999, oecd-patent-quality-indicators, breakthrough-quality-value-divergence]
 method:
   questions: [後続の技術開発の土台になった特許はどれか, 件数では見えない質の差はどこにあるか, 同じ時期の中で目立つ特許はどれか]
   input:
@@ -67,6 +70,8 @@ method:
 また、引用の習慣は国や分野で違う。米国の特許は出願人が引用文献を開示する義務があるため引用が多く、審査官だけが引用を付ける国とは数の性格が違う（未検証）。国をまたぐ比較では同じ基準で数え直す。
 
 出願人自身が過去の自社特許を引用する自己引用は、技術の広がりではなく自社内の積み上げを表す。他社からの被引用だけを数える設計もある。また被引用数は特許の価値そのものではなく、価値と関連する指標にとどまる [S2]。
+
+被引用の上位ほど、この限界は強く出る。上場企業の米国特許を調べた 2026 年の研究では、被引用数で測る技術の質と、登録の日の株価の反応で測る経済価値の相関が、最も飛び抜けた発明の層では消えていた。新しさの度合い、製造や販売など補完する資産の有無、競争の状況によって、価値を生む企業と価値を取る企業が分かれるためと説明されている [S3]。被引用の上位を「最も価値の高い特許」と報告せず、誰が価値を取るかは事業の情報で確かめる（breakthrough-quality-value-divergence）。
 
 ## 関連
 

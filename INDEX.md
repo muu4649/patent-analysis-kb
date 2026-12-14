@@ -1,6 +1,6 @@
 # 一覧
 
-全 230 件（2026-12-12 生成。`scripts/check.py --index` で作り直す）
+全 235 件（2026-12-15 生成。`scripts/check.py --index` で作り直す）
 
 - [種類ごと](#種類ごと)
 - [段階ごと](#段階ごと)
@@ -105,11 +105,12 @@
 | [請求項の文章による影響の大きい特許の早期発見](kb/分析手法/breakthrough-prediction.md) | 分析・解釈 | 研究開発・経営戦略・投資・提携 | 応用 | 一部未検証 |
 | [集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md) | 前処理・分析 | 経営戦略・研究開発・政策・知財実務 | 入門 | 確認済み |
 
-### 指標（18 件）
+### 指標（20 件）
 
 | 名前 | 段階 | 目的 | レベル | 確認 |
 |---|---|---|---|---|
 | [CD 指数（引用による破壊性の指標）](kb/指標/cd-index.md) | 分析・解釈 | 研究開発・経営戦略・政策 | 応用 | 確認済み |
+| [サイエンス・リンケージ（特許から論文への引用による科学への近さ）](kb/指標/science-linkage.md) | 分析・解釈 | 研究開発・経営戦略・政策・投資・提携 | 実務 | 確認済み |
 | [テキストに基づく新規性と影響の指標（新しい語・語の組み合わせとその再利用）](kb/指標/text-based-novelty.md) | 分析・解釈 | 研究開発・経営戦略・投資・提携・政策 | 応用 | 確認済み |
 | [パテント・アセット・インデックス（Patent Asset Index）](kb/指標/patent-asset-index.md) | 分析・解釈 | 経営戦略・投資・提携・知財実務 | 実務 | 一部未検証 |
 | [ファミリーサイズ](kb/指標/family-size.md) | 分析・解釈 | 経営戦略・知財実務・投資・提携 | 実務 | 一部未検証 |
@@ -122,6 +123,7 @@
 | [権利維持年数と維持率](kb/指標/patent-renewal.md) | 分析・解釈 | 経営戦略・知財実務・投資・提携 | 応用 | 一部未検証 |
 | [特許の広さ（特許スコープ）](kb/指標/patent-scope.md) | 分析・解釈 | 経営戦略・研究開発・投資・提携 | 実務 | 確認済み |
 | [特許査定率](kb/指標/grant-rate.md) | 分析・解釈 | 知財実務・経営戦略・研究開発 | 実務 | 一部未検証 |
+| [科学に根ざした新規性（科学の辞書で測る特許の科学への近さ）](kb/指標/science-driven-novelty.md) | 分析・解釈 | 研究開発・経営戦略・投資・提携 | 応用 | 一部未検証 |
 | [組み合わせの新規性（技術分類の初めての組み合わせ）](kb/指標/recombinant-novelty.md) | 分析・解釈 | 研究開発・経営戦略・事業開発 | 応用 | 一部未検証 |
 | [被引用数](kb/指標/forward-citations.md) | 分析・解釈 | 経営戦略・投資・提携・知財実務 | 実務 | 一部未検証 |
 | [請求項の数](kb/指標/claim-count.md) | 分析・解釈 | 知財実務・経営戦略・投資・提携 | 入門 | 確認済み |
@@ -226,7 +228,7 @@
 | [英国知的財産庁 熱電発電の特許ランドスケープ](kb/分析レポート/ukipo-thermoelectric.md) | 母集団作成・分析・報告・活用 | 研究開発・政策・投資・提携 | 実務 | 確認済み |
 | [韓国の電気自動車関連 8 社の要約のテキストマイニングとクラスタ](kb/分析レポート/korea-ev-text-mining.md) | 前処理・分析・解釈 | 研究開発・経営戦略・事業開発 | 応用 | 確認済み |
 
-### 文献（28 件）
+### 文献（30 件）
 
 | 名前 | 段階 | 目的 | レベル | 確認 |
 |---|---|---|---|---|
@@ -247,10 +249,12 @@
 | [WIPO 特許分析ハンドブック（2022）](kb/文献/wipo-patent-analytics-handbook.md) | 母集団作成・前処理・分析 | 知財実務・研究開発・政策 | 応用 | 確認済み |
 | [コーポレートガバナンス・コード 2021 年改訂の知財の項](kb/文献/corporate-governance-code-2021.md) | 目的設定・報告・活用 | 経営戦略・投資・提携 | 入門 | 一部未検証 |
 | [コーポレートガバナンス・コード 2026 年改訂と知財・無形資産への投資](kb/文献/corporate-governance-code-2026.md) | 目的設定・報告・活用 | 経営戦略・投資・提携 | 入門 | 一部未検証 |
+| [ブレイクスルーの発明では技術の質と経済価値がずれる（Marchesini・Valentini 2026）](kb/文献/breakthrough-quality-value-divergence.md) | 解釈・報告・活用 | 経営戦略・投資・提携・研究開発 | 応用 | 一部未検証 |
 | [企業の技術の重点に合わせて分析を設計する（Ena 2021「領域特化」の特許分析）](kb/文献/domain-specific-patent-analytics.md) | 目的設定・分析・報告・活用 | 経営戦略・研究開発 | 実務 | 一部未検証 |
 | [価値創造を加速する知財・無形資産投資・活用のガイダンス（2026）](kb/文献/ip-intangibles-investment-guidance-2026.md) | 目的設定・報告・活用 | 経営戦略・投資・提携・政策 | 入門 | 一部未検証 |
 | [学術文献における特許研究の俯瞰](kb/文献/patent-research-academic-overview.md) | 目的設定・分析 | 研究開発・知財実務・政策 | 実務 | 確認済み |
 | [技術マイニングの計量書誌的な総説](kb/文献/technology-mining-review.md) | 目的設定・分析 | 研究開発・事業開発・経営戦略 | 実務 | 確認済み |
+| [特許はイノベーションの情報をどれだけ捉えるか（Taalbi 2025、情報理論による測定）](kb/文献/patents-innovation-information-loss.md) | 目的設定・解釈 | 政策・研究開発・経営戦略 | 応用 | 一部未検証 |
 | [特許分析の研究の総説（World Patent Information 2013）](kb/文献/patent-analysis-review-2013.md) | 分析 | 知財実務・研究開発 | 実務 | 一部未検証 |
 | [特許庁 知財経営の実践に向けたコミュニケーションガイドブック](kb/文献/jpo-ip-business-communication-guide.md) | 目的設定・報告・活用 | 経営戦略・知財実務 | 入門 | 一部未検証 |
 | [特許庁 経営戦略に資する IP ランドスケープ実践ガイドブック（2024）](kb/文献/jpo-ipl-practice-guidebook-2024.md) | 目的設定・分析・報告・活用 | 経営戦略・事業開発・知財実務 | 入門 | 一部未検証 |
@@ -259,7 +263,7 @@
 | [経営戦略に資する知財情報分析・活用に関する調査研究（令和 2 年度）](kb/文献/jpo-ipl-study-2020.md) | 目的設定・報告・活用 | 経営戦略・事業開発・知財実務 | 入門 | 一部未検証 |
 | [英国知的財産庁の特許データの分析・解釈の手引き](kb/文献/ukipo-patent-guide.md) | 母集団作成・分析・解釈 | 知財実務・政策・経営戦略 | 入門 | 確認済み |
 
-### データソース（11 件）
+### データソース（12 件）
 
 | 名前 | 段階 | 目的 | レベル | 確認 |
 |---|---|---|---|---|
@@ -270,6 +274,7 @@
 | [PATENTSCOPE](kb/データソース/patentscope.md) | 母集団作成・分析 | 知財実務・研究開発・事業開発 | 実務 | 一部未検証 |
 | [PATSTAT](kb/データソース/patstat.md) | 母集団作成・前処理・分析 | 経営戦略・研究開発・政策 | 応用 | 一部未検証 |
 | [PatentsView](kb/データソース/patentsview.md) | 母集団作成・分析 | 政策・研究開発・経営戦略 | 応用 | 一部未検証 |
+| [Reliance on Science（特許から論文への引用の公開データ）](kb/データソース/reliance-on-science.md) | 母集団作成・前処理・分析 | 研究開発・政策・経営戦略・投資・提携 | 応用 | 確認済み |
 | [The Lens](kb/データソース/lens-org.md) | 母集団作成・分析 | 研究開発・事業開発・政策・知財実務 | 実務 | 一部未検証 |
 | [USPTO オープンデータポータル](kb/データソース/uspto-open-data.md) | 母集団作成・前処理・分析 | 知財実務・政策・研究開発 | 応用 | 一部未検証 |
 | [グローバル・ドシエ](kb/データソース/global-dossier.md) | 分析・解釈 | 知財実務・事業開発 | 実務 | 一部未検証 |
@@ -304,7 +309,7 @@
 
 ## 段階ごと
 
-### 目的設定（44 件）
+### 目的設定（45 件）
 
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
 - 考え方: [仮説思考で進める特許分析](kb/考え方/hypothesis-driven-analysis.md)
@@ -338,6 +343,7 @@
 - 文献: [価値創造を加速する知財・無形資産投資・活用のガイダンス（2026）](kb/文献/ip-intangibles-investment-guidance-2026.md)
 - 文献: [学術文献における特許研究の俯瞰](kb/文献/patent-research-academic-overview.md)
 - 文献: [技術マイニングの計量書誌的な総説](kb/文献/technology-mining-review.md)
+- 文献: [特許はイノベーションの情報をどれだけ捉えるか（Taalbi 2025、情報理論による測定）](kb/文献/patents-innovation-information-loss.md)
 - 文献: [特許庁 知財経営の実践に向けたコミュニケーションガイドブック](kb/文献/jpo-ip-business-communication-guide.md)
 - 文献: [特許庁 経営戦略に資する IP ランドスケープ実践ガイドブック（2024）](kb/文献/jpo-ipl-practice-guidebook-2024.md)
 - 文献: [知的財産推進計画 2026 の IP ランドスケープと開示の位置づけ](kb/文献/ip-promotion-plan-2026.md)
@@ -351,7 +357,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 母集団作成（82 件）
+### 母集団作成（83 件）
 
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
 - 考え方: [母集団が結論を決める](kb/考え方/population-determines-conclusion.md)
@@ -421,6 +427,7 @@
 - データソース: [PATENTSCOPE](kb/データソース/patentscope.md)
 - データソース: [PATSTAT](kb/データソース/patstat.md)
 - データソース: [PatentsView](kb/データソース/patentsview.md)
+- データソース: [Reliance on Science（特許から論文への引用の公開データ）](kb/データソース/reliance-on-science.md)
 - データソース: [The Lens](kb/データソース/lens-org.md)
 - データソース: [USPTO オープンデータポータル](kb/データソース/uspto-open-data.md)
 - データソース: [特許庁の特許情報標準データと API](kb/データソース/jpo-bulk-data.md)
@@ -436,7 +443,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 前処理（41 件）
+### 前処理（42 件）
 
 - 調査の種類: [パテントファミリー調査](kb/調査の種類/patent-family-search.md)
 - 検索技法: [ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md)
@@ -467,6 +474,7 @@
 - 文献: [WIPO オープンソース特許分析マニュアル](kb/文献/wipo-open-source-patent-analytics.md)
 - 文献: [WIPO 特許分析ハンドブック（2022）](kb/文献/wipo-patent-analytics-handbook.md)
 - データソース: [PATSTAT](kb/データソース/patstat.md)
+- データソース: [Reliance on Science（特許から論文への引用の公開データ）](kb/データソース/reliance-on-science.md)
 - データソース: [USPTO オープンデータポータル](kb/データソース/uspto-open-data.md)
 - データソース: [特許庁の特許情報標準データと API](kb/データソース/jpo-bulk-data.md)
 - 落とし穴: [ファミリーの二重計上](kb/落とし穴/family-double-counting.md)
@@ -480,7 +488,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 分析（168 件）
+### 分析（171 件）
 
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
 - 考え方: [マクロ・セミマクロ・ミクロの 3 段の分析](kb/考え方/macro-semi-micro.md)
@@ -526,6 +534,7 @@
 - 分析手法: [請求項の文章による影響の大きい特許の早期発見](kb/分析手法/breakthrough-prediction.md)
 - 分析手法: [集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
 - 指標: [CD 指数（引用による破壊性の指標）](kb/指標/cd-index.md)
+- 指標: [サイエンス・リンケージ（特許から論文への引用による科学への近さ）](kb/指標/science-linkage.md)
 - 指標: [テキストに基づく新規性と影響の指標（新しい語・語の組み合わせとその再利用）](kb/指標/text-based-novelty.md)
 - 指標: [パテント・アセット・インデックス（Patent Asset Index）](kb/指標/patent-asset-index.md)
 - 指標: [ファミリーサイズ](kb/指標/family-size.md)
@@ -538,6 +547,7 @@
 - 指標: [権利維持年数と維持率](kb/指標/patent-renewal.md)
 - 指標: [特許の広さ（特許スコープ）](kb/指標/patent-scope.md)
 - 指標: [特許査定率](kb/指標/grant-rate.md)
+- 指標: [科学に根ざした新規性（科学の辞書で測る特許の科学への近さ）](kb/指標/science-driven-novelty.md)
 - 指標: [組み合わせの新規性（技術分類の初めての組み合わせ）](kb/指標/recombinant-novelty.md)
 - 指標: [被引用数](kb/指標/forward-citations.md)
 - 指標: [請求項の数](kb/指標/claim-count.md)
@@ -632,6 +642,7 @@
 - データソース: [PATENTSCOPE](kb/データソース/patentscope.md)
 - データソース: [PATSTAT](kb/データソース/patstat.md)
 - データソース: [PatentsView](kb/データソース/patentsview.md)
+- データソース: [Reliance on Science（特許から論文への引用の公開データ）](kb/データソース/reliance-on-science.md)
 - データソース: [The Lens](kb/データソース/lens-org.md)
 - データソース: [USPTO オープンデータポータル](kb/データソース/uspto-open-data.md)
 - データソース: [グローバル・ドシエ](kb/データソース/global-dossier.md)
@@ -651,7 +662,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 解釈（140 件）
+### 解釈（144 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [マクロ・セミマクロ・ミクロの 3 段の分析](kb/考え方/macro-semi-micro.md)
@@ -697,6 +708,7 @@
 - 分析手法: [課題×解決手段マトリクス](kb/分析手法/problem-solution-matrix.md)
 - 分析手法: [請求項の文章による影響の大きい特許の早期発見](kb/分析手法/breakthrough-prediction.md)
 - 指標: [CD 指数（引用による破壊性の指標）](kb/指標/cd-index.md)
+- 指標: [サイエンス・リンケージ（特許から論文への引用による科学への近さ）](kb/指標/science-linkage.md)
 - 指標: [テキストに基づく新規性と影響の指標（新しい語・語の組み合わせとその再利用）](kb/指標/text-based-novelty.md)
 - 指標: [パテント・アセット・インデックス（Patent Asset Index）](kb/指標/patent-asset-index.md)
 - 指標: [ファミリーサイズ](kb/指標/family-size.md)
@@ -709,6 +721,7 @@
 - 指標: [権利維持年数と維持率](kb/指標/patent-renewal.md)
 - 指標: [特許の広さ（特許スコープ）](kb/指標/patent-scope.md)
 - 指標: [特許査定率](kb/指標/grant-rate.md)
+- 指標: [科学に根ざした新規性（科学の辞書で測る特許の科学への近さ）](kb/指標/science-driven-novelty.md)
 - 指標: [組み合わせの新規性（技術分類の初めての組み合わせ）](kb/指標/recombinant-novelty.md)
 - 指標: [被引用数](kb/指標/forward-citations.md)
 - 指標: [請求項の数](kb/指標/claim-count.md)
@@ -777,6 +790,8 @@
 - 文献: [PatEx-Gym 2026 AI が自ら探す先行技術調査の評価基盤](kb/文献/patex-gym-2026.md)
 - 文献: [PatentAgentBench 2026 特許実務 8 種での AI エージェントの評価](kb/文献/patentagentbench-2026.md)
 - 文献: [Trajtenberg 1990 被引用数で重み付けした特許件数](kb/文献/trajtenberg-1990.md)
+- 文献: [ブレイクスルーの発明では技術の質と経済価値がずれる（Marchesini・Valentini 2026）](kb/文献/breakthrough-quality-value-divergence.md)
+- 文献: [特許はイノベーションの情報をどれだけ捉えるか（Taalbi 2025、情報理論による測定）](kb/文献/patents-innovation-information-loss.md)
 - 文献: [英国知的財産庁の特許データの分析・解釈の手引き](kb/文献/ukipo-patent-guide.md)
 - データソース: [グローバル・ドシエ](kb/データソース/global-dossier.md)
 - 落とし穴: [キーワードの偏りで母集団がゆがむ](kb/落とし穴/keyword-bias.md)
@@ -794,7 +809,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 報告・活用（79 件）
+### 報告・活用（80 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -859,6 +874,7 @@
 - 文献: [WIPO 特許ランドスケープ報告書作成のガイドライン](kb/文献/wipo-plr-guidelines.md)
 - 文献: [コーポレートガバナンス・コード 2021 年改訂の知財の項](kb/文献/corporate-governance-code-2021.md)
 - 文献: [コーポレートガバナンス・コード 2026 年改訂と知財・無形資産への投資](kb/文献/corporate-governance-code-2026.md)
+- 文献: [ブレイクスルーの発明では技術の質と経済価値がずれる（Marchesini・Valentini 2026）](kb/文献/breakthrough-quality-value-divergence.md)
 - 文献: [企業の技術の重点に合わせて分析を設計する（Ena 2021「領域特化」の特許分析）](kb/文献/domain-specific-patent-analytics.md)
 - 文献: [価値創造を加速する知財・無形資産投資・活用のガイダンス（2026）](kb/文献/ip-intangibles-investment-guidance-2026.md)
 - 文献: [特許庁 知財経営の実践に向けたコミュニケーションガイドブック](kb/文献/jpo-ip-business-communication-guide.md)
@@ -878,7 +894,7 @@
 
 ## 目的ごと
 
-### 経営戦略（162 件）
+### 経営戦略（167 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -928,6 +944,7 @@
 - 分析手法: [請求項の文章による影響の大きい特許の早期発見](kb/分析手法/breakthrough-prediction.md)
 - 分析手法: [集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
 - 指標: [CD 指数（引用による破壊性の指標）](kb/指標/cd-index.md)
+- 指標: [サイエンス・リンケージ（特許から論文への引用による科学への近さ）](kb/指標/science-linkage.md)
 - 指標: [テキストに基づく新規性と影響の指標（新しい語・語の組み合わせとその再利用）](kb/指標/text-based-novelty.md)
 - 指標: [パテント・アセット・インデックス（Patent Asset Index）](kb/指標/patent-asset-index.md)
 - 指標: [ファミリーサイズ](kb/指標/family-size.md)
@@ -940,6 +957,7 @@
 - 指標: [権利維持年数と維持率](kb/指標/patent-renewal.md)
 - 指標: [特許の広さ（特許スコープ）](kb/指標/patent-scope.md)
 - 指標: [特許査定率](kb/指標/grant-rate.md)
+- 指標: [科学に根ざした新規性（科学の辞書で測る特許の科学への近さ）](kb/指標/science-driven-novelty.md)
 - 指標: [組み合わせの新規性（技術分類の初めての組み合わせ）](kb/指標/recombinant-novelty.md)
 - 指標: [被引用数](kb/指標/forward-citations.md)
 - 指標: [請求項の数](kb/指標/claim-count.md)
@@ -1014,9 +1032,11 @@
 - 文献: [Trajtenberg 1990 被引用数で重み付けした特許件数](kb/文献/trajtenberg-1990.md)
 - 文献: [コーポレートガバナンス・コード 2021 年改訂の知財の項](kb/文献/corporate-governance-code-2021.md)
 - 文献: [コーポレートガバナンス・コード 2026 年改訂と知財・無形資産への投資](kb/文献/corporate-governance-code-2026.md)
+- 文献: [ブレイクスルーの発明では技術の質と経済価値がずれる（Marchesini・Valentini 2026）](kb/文献/breakthrough-quality-value-divergence.md)
 - 文献: [企業の技術の重点に合わせて分析を設計する（Ena 2021「領域特化」の特許分析）](kb/文献/domain-specific-patent-analytics.md)
 - 文献: [価値創造を加速する知財・無形資産投資・活用のガイダンス（2026）](kb/文献/ip-intangibles-investment-guidance-2026.md)
 - 文献: [技術マイニングの計量書誌的な総説](kb/文献/technology-mining-review.md)
+- 文献: [特許はイノベーションの情報をどれだけ捉えるか（Taalbi 2025、情報理論による測定）](kb/文献/patents-innovation-information-loss.md)
 - 文献: [特許庁 知財経営の実践に向けたコミュニケーションガイドブック](kb/文献/jpo-ip-business-communication-guide.md)
 - 文献: [特許庁 経営戦略に資する IP ランドスケープ実践ガイドブック（2024）](kb/文献/jpo-ipl-practice-guidebook-2024.md)
 - 文献: [知的財産推進計画 2026 の IP ランドスケープと開示の位置づけ](kb/文献/ip-promotion-plan-2026.md)
@@ -1025,6 +1045,7 @@
 - 文献: [英国知的財産庁の特許データの分析・解釈の手引き](kb/文献/ukipo-patent-guide.md)
 - データソース: [PATSTAT](kb/データソース/patstat.md)
 - データソース: [PatentsView](kb/データソース/patentsview.md)
+- データソース: [Reliance on Science（特許から論文への引用の公開データ）](kb/データソース/reliance-on-science.md)
 - データソース: [特許庁の特許情報標準データと API](kb/データソース/jpo-bulk-data.md)
 - 落とし穴: [キーワードの偏りで母集団がゆがむ](kb/落とし穴/keyword-bias.md)
 - 落とし穴: [ファミリーの二重計上](kb/落とし穴/family-double-counting.md)
@@ -1146,7 +1167,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 研究開発（154 件）
+### 研究開発（159 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [マクロ・セミマクロ・ミクロの 3 段の分析](kb/考え方/macro-semi-micro.md)
@@ -1208,6 +1229,7 @@
 - 分析手法: [請求項の文章による影響の大きい特許の早期発見](kb/分析手法/breakthrough-prediction.md)
 - 分析手法: [集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
 - 指標: [CD 指数（引用による破壊性の指標）](kb/指標/cd-index.md)
+- 指標: [サイエンス・リンケージ（特許から論文への引用による科学への近さ）](kb/指標/science-linkage.md)
 - 指標: [テキストに基づく新規性と影響の指標（新しい語・語の組み合わせとその再利用）](kb/指標/text-based-novelty.md)
 - 指標: [一般性指数と独創性指数](kb/指標/generality-originality.md)
 - 指標: [出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)
@@ -1216,6 +1238,7 @@
 - 指標: [技術の性能の改善率（特許の引用の中心性による推定）](kb/指標/technology-improvement-rate.md)
 - 指標: [特許の広さ（特許スコープ）](kb/指標/patent-scope.md)
 - 指標: [特許査定率](kb/指標/grant-rate.md)
+- 指標: [科学に根ざした新規性（科学の辞書で測る特許の科学への近さ）](kb/指標/science-driven-novelty.md)
 - 指標: [組み合わせの新規性（技術分類の初めての組み合わせ）](kb/指標/recombinant-novelty.md)
 - 指標: [顕示技術優位（RTA）](kb/指標/rta.md)
 - ユースケース: [大学・研究機関の技術移転](kb/ユースケース/university-tech-transfer.md)
@@ -1278,9 +1301,11 @@
 - 文献: [WIPO オープンソース特許分析マニュアル](kb/文献/wipo-open-source-patent-analytics.md)
 - 文献: [WIPO 特許ランドスケープ報告書作成のガイドライン](kb/文献/wipo-plr-guidelines.md)
 - 文献: [WIPO 特許分析ハンドブック（2022）](kb/文献/wipo-patent-analytics-handbook.md)
+- 文献: [ブレイクスルーの発明では技術の質と経済価値がずれる（Marchesini・Valentini 2026）](kb/文献/breakthrough-quality-value-divergence.md)
 - 文献: [企業の技術の重点に合わせて分析を設計する（Ena 2021「領域特化」の特許分析）](kb/文献/domain-specific-patent-analytics.md)
 - 文献: [学術文献における特許研究の俯瞰](kb/文献/patent-research-academic-overview.md)
 - 文献: [技術マイニングの計量書誌的な総説](kb/文献/technology-mining-review.md)
+- 文献: [特許はイノベーションの情報をどれだけ捉えるか（Taalbi 2025、情報理論による測定）](kb/文献/patents-innovation-information-loss.md)
 - 文献: [特許分析の研究の総説（World Patent Information 2013）](kb/文献/patent-analysis-review-2013.md)
 - データソース: [Espacenet](kb/データソース/espacenet.md)
 - データソース: [Google Patents](kb/データソース/google-patents.md)
@@ -1288,6 +1313,7 @@
 - データソース: [PATENTSCOPE](kb/データソース/patentscope.md)
 - データソース: [PATSTAT](kb/データソース/patstat.md)
 - データソース: [PatentsView](kb/データソース/patentsview.md)
+- データソース: [Reliance on Science（特許から論文への引用の公開データ）](kb/データソース/reliance-on-science.md)
 - データソース: [The Lens](kb/データソース/lens-org.md)
 - データソース: [USPTO オープンデータポータル](kb/データソース/uspto-open-data.md)
 - データソース: [特許庁の特許情報標準データと API](kb/データソース/jpo-bulk-data.md)
@@ -1415,7 +1441,7 @@
 - 落とし穴: [譲渡・合併・子会社で出願人が変わる](kb/落とし穴/applicant-change.md)
 - 分析ワークフロー: [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
 
-### 投資・提携（67 件）
+### 投資・提携（71 件）
 
 - 考え方: [先行指標としての特許と弱いシグナル](kb/考え方/patents-as-leading-indicator.md)
 - 考え方: [特許の数と事業の実態のずれ](kb/考え方/patent-vs-business-reality.md)
@@ -1431,12 +1457,14 @@
 - 分析手法: [引用分析](kb/分析手法/citation-analysis.md)
 - 分析手法: [発明者分析](kb/分析手法/inventor-analysis.md)
 - 分析手法: [請求項の文章による影響の大きい特許の早期発見](kb/分析手法/breakthrough-prediction.md)
+- 指標: [サイエンス・リンケージ（特許から論文への引用による科学への近さ）](kb/指標/science-linkage.md)
 - 指標: [テキストに基づく新規性と影響の指標（新しい語・語の組み合わせとその再利用）](kb/指標/text-based-novelty.md)
 - 指標: [パテント・アセット・インデックス（Patent Asset Index）](kb/指標/patent-asset-index.md)
 - 指標: [ファミリーサイズ](kb/指標/family-size.md)
 - 指標: [株価の反応による特許の経済価値（KPSS の値）](kb/指標/stock-market-patent-value.md)
 - 指標: [権利維持年数と維持率](kb/指標/patent-renewal.md)
 - 指標: [特許の広さ（特許スコープ）](kb/指標/patent-scope.md)
+- 指標: [科学に根ざした新規性（科学の辞書で測る特許の科学への近さ）](kb/指標/science-driven-novelty.md)
 - 指標: [被引用数](kb/指標/forward-citations.md)
 - 指標: [請求項の数](kb/指標/claim-count.md)
 - 指標: [集中度（ハーフィンダール・ハーシュマン指数 HHI）](kb/指標/hhi.md)
@@ -1472,10 +1500,12 @@
 - 分析レポート: [英国知的財産庁 熱電発電の特許ランドスケープ](kb/分析レポート/ukipo-thermoelectric.md)
 - 文献: [コーポレートガバナンス・コード 2021 年改訂の知財の項](kb/文献/corporate-governance-code-2021.md)
 - 文献: [コーポレートガバナンス・コード 2026 年改訂と知財・無形資産への投資](kb/文献/corporate-governance-code-2026.md)
+- 文献: [ブレイクスルーの発明では技術の質と経済価値がずれる（Marchesini・Valentini 2026）](kb/文献/breakthrough-quality-value-divergence.md)
 - 文献: [価値創造を加速する知財・無形資産投資・活用のガイダンス（2026）](kb/文献/ip-intangibles-investment-guidance-2026.md)
 - 文献: [知的財産推進計画 2026 の IP ランドスケープと開示の位置づけ](kb/文献/ip-promotion-plan-2026.md)
 - 文献: [知財・無形資産ガバナンスガイドライン](kb/文献/ip-governance-guideline.md)
 - データソース: [MedsPaL（医薬品の特許とライセンスの状況のデータベース）](kb/データソース/medspal.md)
+- データソース: [Reliance on Science（特許から論文への引用の公開データ）](kb/データソース/reliance-on-science.md)
 - 落とし穴: [件数は価値ではない](kb/落とし穴/count-is-not-value.md)
 - 落とし穴: [出願と権利の取り違え](kb/落とし穴/application-vs-grant.md)
 - 落とし穴: [国による出願の性格の違い](kb/落とし穴/country-filing-differences.md)
@@ -1485,7 +1515,7 @@
 - 分析ワークフロー: [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
 - 分析ワークフロー: [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
 
-### 政策（79 件）
+### 政策（82 件）
 
 - 調査の種類: [技術動向調査](kb/調査の種類/technology-trend-survey.md)
 - 検索技法: [種の特許から機械学習で母集団を広げる（半自動の母集団作り）](kb/検索技法/automated-patent-landscaping.md)
@@ -1496,6 +1526,7 @@
 - 分析手法: [特許向けの文書の埋め込みによる技術の距離の測定](kb/分析手法/patent-text-similarity.md)
 - 分析手法: [集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
 - 指標: [CD 指数（引用による破壊性の指標）](kb/指標/cd-index.md)
+- 指標: [サイエンス・リンケージ（特許から論文への引用による科学への近さ）](kb/指標/science-linkage.md)
 - 指標: [テキストに基づく新規性と影響の指標（新しい語・語の組み合わせとその再利用）](kb/指標/text-based-novelty.md)
 - 指標: [一般性指数と独創性指数](kb/指標/generality-originality.md)
 - 指標: [出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)
@@ -1556,12 +1587,14 @@
 - 文献: [WIPO 特許分析ハンドブック（2022）](kb/文献/wipo-patent-analytics-handbook.md)
 - 文献: [価値創造を加速する知財・無形資産投資・活用のガイダンス（2026）](kb/文献/ip-intangibles-investment-guidance-2026.md)
 - 文献: [学術文献における特許研究の俯瞰](kb/文献/patent-research-academic-overview.md)
+- 文献: [特許はイノベーションの情報をどれだけ捉えるか（Taalbi 2025、情報理論による測定）](kb/文献/patents-innovation-information-loss.md)
 - 文献: [知的財産推進計画 2026 の IP ランドスケープと開示の位置づけ](kb/文献/ip-promotion-plan-2026.md)
 - 文献: [知財・無形資産ガバナンスガイドライン](kb/文献/ip-governance-guideline.md)
 - 文献: [英国知的財産庁の特許データの分析・解釈の手引き](kb/文献/ukipo-patent-guide.md)
 - データソース: [MedsPaL（医薬品の特許とライセンスの状況のデータベース）](kb/データソース/medspal.md)
 - データソース: [PATSTAT](kb/データソース/patstat.md)
 - データソース: [PatentsView](kb/データソース/patentsview.md)
+- データソース: [Reliance on Science（特許から論文への引用の公開データ）](kb/データソース/reliance-on-science.md)
 - データソース: [The Lens](kb/データソース/lens-org.md)
 - データソース: [USPTO オープンデータポータル](kb/データソース/uspto-open-data.md)
 - 落とし穴: [国による出願の性格の違い](kb/落とし穴/country-filing-differences.md)
@@ -1741,6 +1774,7 @@
 | 名前 | 答える問い | 言えないこと |
 |---|---|---|
 | [CD 指数（引用による破壊性の指標）](kb/指標/cd-index.md) | この特許は先行技術を置き換えたのか、強めたのか／後の発明者は先行技術ではなくこの特許を土台にしたか | 影響の大きさそのものの評価／後方引用の欠けたデータでの年をまたいだ比較／出願したばかりの特許の評価 |
+| [サイエンス・リンケージ（特許から論文への引用による科学への近さ）](kb/指標/science-linkage.md) | この技術分野の特許はどれだけ学術論文に頼っているか／どの企業・分野が基礎研究に近いところで発明しているか | 1 件の特許の価値の判断／引用の慣行が違う特許庁の間の単純な比較／引用されない形での科学の影響の測定 |
 | [テキストに基づく新規性と影響の指標（新しい語・語の組み合わせとその再利用）](kb/指標/text-based-novelty.md) | この特許は特許の世界に初めて現れた語や語の組み合わせを持ち込んだか／持ち込んだ語はその後どれだけ使われたか | 法律上の新規性の判断／出願したばかりの特許の影響の評価／表記の違う言語や国の特許との直接の比較 |
 | [パテント・アセット・インデックス（Patent Asset Index）](kb/指標/patent-asset-index.md) | 自社と競合の特許ポートフォリオの強さは、件数ではなく質と市場の広さで見るとどう並ぶか／1 つのファミリーが同じ分野の平均の何倍の重みを持つか | 1 件ごとの権利範囲や有効性の判断／金額での特許の価値の算定／算出の細部を自分で再現すること |
 | [ファミリーサイズ](kb/指標/family-size.md) | 出願人が価値を高く見込んでいる発明はどれか／競合はどこの市場に力を入れているか | 技術的に優れているかどうかの判断／ファミリーが出そろわない公開前の出願の評価 |
@@ -1753,6 +1787,7 @@
 | [権利維持年数と維持率](kb/指標/patent-renewal.md) | 権利者がその特許を価値ありと見て維持しているか／どの出願人が保有特許を選別して維持しているか | 発明の技術的・社会的な価値の判断／国をまたいだ比較／登録から日の浅い特許の評価 |
 | [特許の広さ（特許スコープ）](kb/指標/patent-scope.md) | その特許は技術的にどれだけ広い範囲にまたがるか／技術的・市場的な価値が高い可能性があるか／審査の間に請求項の広さはどれだけ狭まったか | 実際の事業での使われ方の判断／請求項の権利範囲の広さの判断／化学と電気など分野をまたいだ比較／庁・言語・翻訳をまたいだ請求項の長さや数の比較／1 件ごとの特許の価値の判断 |
 | [特許査定率](kb/指標/grant-rate.md) | どの出願人が通る見込みのある出願を選んで出しているか／分野ごとに審査の厳しさや先行技術の密度は違うか | 権利の広さの判断／国をまたいだ比較／審査が終わっていない新しい出願年の評価 |
+| [科学に根ざした新規性（科学の辞書で測る特許の科学への近さ）](kb/指標/science-driven-novelty.md) | この特許の新しさは科学の知識から来ているか／論文を引用していない特許でも科学の影響を受けているか | 分野をまたいだ値の直接の比較／法律上の新規性の判断／1 つの値だけでの投資の判断 |
 | [組み合わせの新規性（技術分類の初めての組み合わせ）](kb/指標/recombinant-novelty.md) | この特許はそれまで一緒に使われたことのない技術を組み合わせたか／この特許はそれまで誰も頼らなかった分野の知識に頼ったか | 発明が成功したかの判断／法律上の新規性の判断／細かすぎる分類の階層での比較 |
 | [被引用数](kb/指標/forward-citations.md) | 後続の技術開発の土台になった特許はどれか／件数では見えない質の差はどこにあるか／同じ時期の中で目立つ特許はどれか | 特許の価値そのものの断定／公開年の違う特許の生の数での比較 |
 | [請求項の数](kb/指標/claim-count.md) | 出願人がその特許をどれだけ重く見ているか／守りたい技術の側面がどれだけ多いか | 権利範囲の広さの判断／庁をまたいだ比較や古い特許との比較 |
@@ -1787,6 +1822,7 @@
 - [Trajtenberg 1990 被引用数で重み付けした特許件数](kb/文献/trajtenberg-1990.md) ← [被引用数](kb/指標/forward-citations.md)
 - [WIPO オープンソース特許分析マニュアル](kb/文献/wipo-open-source-patent-analytics.md) ← [書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md)
 - [WIPO 特許ランドスケープ報告書作成のガイドライン](kb/文献/wipo-plr-guidelines.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[分類付与の精度の確かめ方：抜き取りと一致率](kb/分析手法/classification-accuracy-check.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)、[技術動向調査](kb/調査の種類/technology-trend-survey.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[独自分類の設計と付与](kb/分析手法/custom-classification.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
+- [ブレイクスルーの発明では技術の質と経済価値がずれる（Marchesini・Valentini 2026）](kb/文献/breakthrough-quality-value-divergence.md) ← [被引用数](kb/指標/forward-citations.md)
 - [経営戦略に資する知財情報分析・活用に関する調査研究（令和 2 年度）](kb/文献/jpo-ipl-study-2020.md) ← [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
 ### この事例・レポートで使われている項目（demonstrated_by）
@@ -1812,6 +1848,7 @@
 ### 同じ問いに答える別の手法（alternative_to）
 
 - [FI と F ターム](kb/検索技法/fi-fterm.md) ← [国際特許分類 IPC](kb/検索技法/ipc.md)
+- [サイエンス・リンケージ（特許から論文への引用による科学への近さ）](kb/指標/science-linkage.md) ← [科学に根ざした新規性（科学の辞書で測る特許の科学への近さ）](kb/指標/science-driven-novelty.md)
 - [テキストに基づく新規性と影響の指標（新しい語・語の組み合わせとその再利用）](kb/指標/text-based-novelty.md) ← [組み合わせの新規性（技術分類の初めての組み合わせ）](kb/指標/recombinant-novelty.md)、[請求項の文章による影響の大きい特許の早期発見](kb/分析手法/breakthrough-prediction.md)
 - [テキストマイニング・共起ネットワーク](kb/分析手法/text-mining.md) ← [トピックモデル](kb/分析手法/topic-modeling.md)
 - [トピックモデル](kb/分析手法/topic-modeling.md) ← [テキストマイニング・共起ネットワーク](kb/分析手法/text-mining.md)、[文書の埋め込みとクラスタリング](kb/分析手法/embedding-clustering.md)
@@ -1828,6 +1865,7 @@
 - [特許の広さ（特許スコープ）](kb/指標/patent-scope.md) ← [請求項の数](kb/指標/claim-count.md)
 - [生成位相マッピング（GTM）による技術機会の探索](kb/分析手法/gtm-technology-opportunity.md) ← [形態分析による技術機会の探索](kb/分析手法/morphology-analysis.md)、[知識ネットワークを作り、評価して技術機会を探す](kb/分析手法/knowledge-network-opportunity-discovery.md)
 - [異分野の技術機会の分析（機能の階層化・トピック・生成 AI）](kb/分析手法/cross-field-opportunity-analysis.md) ← [機能の似かよりから技術の新しい用途を探す](kb/分析手法/function-based-opportunity-discovery.md)
+- [科学に根ざした新規性（科学の辞書で測る特許の科学への近さ）](kb/指標/science-driven-novelty.md) ← [サイエンス・リンケージ（特許から論文への引用による科学への近さ）](kb/指標/science-linkage.md)
 - [組み合わせの新規性（技術分類の初めての組み合わせ）](kb/指標/recombinant-novelty.md) ← [テキストに基づく新規性と影響の指標（新しい語・語の組み合わせとその再利用）](kb/指標/text-based-novelty.md)
 - [製品ランドスケープ分析（特許と製品の情報を語の埋め込みで結ぶ用途探索）](kb/分析手法/product-landscape-analysis.md) ← [機能の似かよりから技術の新しい用途を探す](kb/分析手法/function-based-opportunity-discovery.md)
 - [請求項の数](kb/指標/claim-count.md) ← [特許の広さ（特許スコープ）](kb/指標/patent-scope.md)
